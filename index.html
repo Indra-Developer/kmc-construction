@@ -625,7 +625,7 @@
                     </button>
                 </div>
 
-                <div id="top-projects-container" class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10"></div>
+                <div id="top-projects-container" class="grid grid-cols-2 md:grid-cols-3 gap-2.5 md:gap-5 mt-6 md:mt-10"></div>
             </div>
         </section>
 
@@ -874,7 +874,7 @@
                     </a>
                 </div>
 
-                <div id="youtube-videos-container" class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10"></div>
+                <div id="youtube-videos-container" class="grid grid-cols-2 md:grid-cols-3 gap-2.5 md:gap-5 mt-6 md:mt-10"></div>
             </div>
         </section>
 
@@ -897,7 +897,7 @@
                     </button>
                 </div>
 
-                <div id="gallery-images-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 mt-10"></div>
+                <div id="gallery-images-container" class="grid grid-cols-2 md:grid-cols-3 gap-2.5 md:gap-5 mt-6 md:mt-10"></div>
             </div>
         </section>
 
@@ -1720,7 +1720,179 @@
             if (e.target === this) closePopup();
         });
     </script>
-    <script type="module">
+    
+<style id="kmc-mobile-app-dynamic-styles">
+  @media (max-width: 767px) {
+    #dynamic-top-projects,
+    #dynamic-youtube-videos,
+    #dynamic-gallery-images {
+      padding: 2rem .75rem !important;
+    }
+
+    #dynamic-top-projects .inline-block,
+    #dynamic-youtube-videos .inline-block,
+    #dynamic-gallery-images .inline-block {
+      font-size: 12px !important;
+      letter-spacing: 1.8px !important;
+      margin-bottom: .45rem !important;
+    }
+
+    #dynamic-top-projects h2,
+    #dynamic-youtube-videos h2,
+    #dynamic-gallery-images h2 {
+      font-size: 22px !important;
+      line-height: 1.12 !important;
+      text-align: left !important;
+      margin-bottom: .25rem !important;
+    }
+
+    #dynamic-top-projects .flex.items-end,
+    #dynamic-youtube-videos .flex.items-end,
+    #dynamic-gallery-images .flex.items-end {
+      align-items: flex-start !important;
+      margin-bottom: .8rem !important;
+      gap: .65rem !important;
+    }
+
+    #dynamic-top-projects button,
+    #dynamic-youtube-videos a,
+    #dynamic-gallery-images button {
+      font-size: 11px !important;
+      padding: .55rem .75rem !important;
+      border-radius: 12px !important;
+    }
+
+    .kmc-app-card {
+      border-radius: 18px !important;
+      box-shadow: 0 10px 24px rgba(15,23,42,.08) !important;
+      overflow: hidden !important;
+    }
+
+    .kmc-app-card:hover {
+      transform: translateY(-2px) !important;
+    }
+
+    .kmc-app-img {
+      height: 104px !important;
+    }
+
+    .kmc-app-img img {
+      object-fit: cover !important;
+    }
+
+    .kmc-app-badge {
+      font-size: 8px !important;
+      letter-spacing: .4px !important;
+      padding: 3px 6px !important;
+      border-radius: 999px !important;
+      top: 7px !important;
+      left: 7px !important;
+      max-width: calc(100% - 14px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .kmc-app-status {
+      display: none !important;
+    }
+
+    .kmc-app-body {
+      padding: .58rem !important;
+    }
+
+    .kmc-app-title {
+      font-size: 11px !important;
+      line-height: 1.18 !important;
+      font-weight: 900 !important;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 26px;
+    }
+
+    .kmc-app-desc {
+      font-size: 9.5px !important;
+      line-height: 1.35 !important;
+      margin-top: .28rem !important;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 25px;
+    }
+
+    .kmc-app-meta {
+      margin-top: .42rem !important;
+      font-size: 9.2px !important;
+      line-height: 1.2 !important;
+      gap: 3px !important;
+    }
+
+    .kmc-app-specs {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: .35rem !important;
+      margin-top: .5rem !important;
+    }
+
+    .kmc-app-spec {
+      border-radius: 10px !important;
+      padding: .33rem .25rem !important;
+    }
+
+    .kmc-app-spec-label {
+      font-size: 7.8px !important;
+      line-height: 1 !important;
+    }
+
+    .kmc-app-spec-value {
+      font-size: 9px !important;
+      line-height: 1.1 !important;
+      margin-top: .15rem !important;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .kmc-app-desktop-only {
+      display: none !important;
+    }
+
+    .kmc-app-actions {
+      display: none !important;
+    }
+
+    .kmc-app-mobile-cta {
+      display: flex !important;
+      margin-top: .55rem !important;
+      height: 30px !important;
+      align-items: center !important;
+      justify-content: center !important;
+      border-radius: 10px !important;
+      font-size: 9.5px !important;
+      font-weight: 900 !important;
+    }
+
+    .kmc-app-play {
+      width: 38px !important;
+      height: 38px !important;
+      font-size: 14px !important;
+    }
+
+    .kmc-app-gallery-chip-wrap {
+      display: none !important;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .kmc-app-mobile-cta {
+      display: none !important;
+    }
+  }
+</style>
+
+<script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
   import { getFirestore, collection, getDocs, query, where, orderBy } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
@@ -1738,8 +1910,8 @@
   const db = getFirestore(app);
 
   const sectionState = {
-    loading: "<p class='text-slate-500 col-span-full'>Loading...</p>",
-    empty: "<p class='text-red-500 col-span-full'>No cards found.</p>"
+    loading: "<p class='text-slate-500 col-span-full text-sm max-md:text-[11px]'>Loading...</p>",
+    empty: "<p class='text-red-500 col-span-full text-sm max-md:text-[11px]'>No cards found.</p>"
   };
 
   function safeText(value) {
@@ -1763,7 +1935,7 @@
   function renderError(container, title, error) {
     console.error(title, error);
     container.innerHTML = `
-      <div class="bg-red-50 border border-red-200 text-red-700 p-4 rounded-xl col-span-full">
+      <div class="bg-red-50 border border-red-200 text-red-700 p-4 rounded-xl col-span-full text-sm max-md:text-[11px]">
         ${safeText(title)}: ${safeText(error.message)}
       </div>
     `;
@@ -1795,39 +1967,41 @@
         const project = doc.data();
 
         container.insertAdjacentHTML("beforeend", `
-          <article class="group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg">
-            <div class="relative h-[220px] overflow-hidden bg-offWhite">
+          <article class="kmc-app-card group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg">
+            <div class="kmc-app-img relative h-[205px] overflow-hidden bg-offWhite">
               <img src="${safeUrl(project.coverImageUrl)}" alt="${safeText(project.title || 'Project image')}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.07]" />
-              <span class="absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(project.category || 'Project')}</span>
-              <span class="absolute top-3 right-3 bg-[#dcfce7] text-[#166534] text-[10px] font-extrabold tracking-[.5px] uppercase py-1 px-3 rounded-full">${safeText(project.status || 'Available')}</span>
+              <span class="kmc-app-badge absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(project.category || 'Project')}</span>
+              <span class="kmc-app-status absolute top-3 right-3 bg-[#dcfce7] text-[#166534] text-[10px] font-extrabold tracking-[.5px] uppercase py-1 px-3 rounded-full">${safeText(project.status || 'Available')}</span>
             </div>
 
-            <div class="p-5">
-              <h3 class="font-heading text-[18px] font-black text-text leading-tight">${safeText(project.title)}</h3>
-              <p class="text-textLight text-[13px] leading-[1.7] mt-2 line-clamp-2">${safeText(project.shortDescription)}</p>
+            <div class="kmc-app-body p-4">
+              <h3 class="kmc-app-title font-heading text-[17px] font-black text-text leading-tight">${safeText(project.title)}</h3>
+              <p class="kmc-app-desc text-textLight text-[12.5px] leading-[1.65] mt-2 line-clamp-2">${safeText(project.shortDescription)}</p>
 
-              <div class="flex items-center gap-1.5 mt-4 text-[13px] text-textMid font-bold">
-                <span>📍</span><span>${safeText(project.location)}</span>
+              <div class="kmc-app-meta flex items-center gap-1.5 mt-3 text-[12px] text-textMid font-bold">
+                <span>📍</span><span class="line-clamp-1">${safeText(project.location)}</span>
               </div>
 
-              <div class="grid grid-cols-3 gap-2 mt-4">
-                <div class="bg-brandLight border border-border rounded-xl p-2 text-center">
-                  <div class="text-[11px] text-textLight font-bold">BHK</div>
-                  <div class="text-[13px] text-brand font-black">${safeText(project.bhk || '-')}</div>
+              <div class="kmc-app-specs grid grid-cols-3 gap-2 mt-3">
+                <div class="kmc-app-spec bg-brandLight border border-border rounded-xl p-2 text-center">
+                  <div class="kmc-app-spec-label text-[10px] text-textLight font-bold">BHK</div>
+                  <div class="kmc-app-spec-value text-[12px] text-brand font-black">${safeText(project.bhk || '-')}</div>
                 </div>
-                <div class="bg-brandLight border border-border rounded-xl p-2 text-center">
-                  <div class="text-[11px] text-textLight font-bold">Area</div>
-                  <div class="text-[13px] text-brand font-black">${safeText(project.areaSqFt || '-')} sq.ft</div>
+                <div class="kmc-app-spec bg-brandLight border border-border rounded-xl p-2 text-center">
+                  <div class="kmc-app-spec-label text-[10px] text-textLight font-bold">Area</div>
+                  <div class="kmc-app-spec-value text-[12px] text-brand font-black">${safeText(project.areaSqFt || '-')}</div>
                 </div>
-                <div class="bg-brandLight border border-border rounded-xl p-2 text-center">
-                  <div class="text-[11px] text-textLight font-bold">Price</div>
-                  <div class="text-[13px] text-brand font-black">${safeText(project.price || '-')}</div>
+                <div class="kmc-app-spec kmc-app-desktop-only bg-brandLight border border-border rounded-xl p-2 text-center">
+                  <div class="kmc-app-spec-label text-[10px] text-textLight font-bold">Price</div>
+                  <div class="kmc-app-spec-value text-[12px] text-brand font-black">${safeText(project.price || '-')}</div>
                 </div>
               </div>
 
-              <div class="flex gap-2 mt-5">
-                <button class="flex-1 bg-brand text-white py-2.5 rounded-xl text-[13px] font-bold" onclick="location.href='projects.html'">View Details</button>
-                <button class="flex-1 border border-brand text-brand py-2.5 rounded-xl text-[13px] font-bold" onclick="openPopup()">Enquire</button>
+              <button class="kmc-app-mobile-cta hidden w-full bg-brand text-white" onclick="location.href='projects.html'">View Details</button>
+
+              <div class="kmc-app-actions flex gap-2 mt-4">
+                <button class="flex-1 bg-brand text-white py-2.5 rounded-xl text-[12px] font-bold" onclick="location.href='projects.html'">View Details</button>
+                <button class="flex-1 border border-brand text-brand py-2.5 rounded-xl text-[12px] font-bold" onclick="openPopup()">Enquire</button>
               </div>
             </div>
           </article>
@@ -1865,20 +2039,21 @@
         const youtubeUrl = safeUrl(video.youtubeUrl);
 
         container.insertAdjacentHTML("beforeend", `
-          <article class="group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg cursor-pointer" onclick="window.open('${youtubeUrl}', '_blank')">
-            <div class="relative h-[220px] overflow-hidden bg-black">
+          <article class="kmc-app-card group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg cursor-pointer" onclick="window.open('${youtubeUrl}', '_blank')">
+            <div class="kmc-app-img relative h-[205px] overflow-hidden bg-black">
               <img src="${safeUrl(video.thumbnailUrl)}" alt="${safeText(video.title || 'YouTube video')}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.07]" />
               <div class="absolute inset-0 bg-black/25 flex items-center justify-center">
-                <div class="w-16 h-16 rounded-full bg-[#ff0000] text-white flex items-center justify-center text-2xl shadow-lg group-hover:scale-110 transition-transform duration-300">▶</div>
+                <div class="kmc-app-play w-14 h-14 rounded-full bg-[#ff0000] text-white flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition-transform duration-300">▶</div>
               </div>
-              <span class="absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(video.category || 'Video')}</span>
+              <span class="kmc-app-badge absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(video.category || 'Video')}</span>
             </div>
 
-            <div class="p-5">
-              <h3 class="font-heading text-[18px] font-black text-text leading-tight">${safeText(video.title)}</h3>
-              <p class="text-textLight text-[13px] leading-[1.7] mt-2 line-clamp-2">${safeText(video.shortDescription)}</p>
-              <div class="mt-4 text-[13px] text-textMid font-bold">🎬 ${safeText(video.relatedProjectName || 'KMC Construction')}</div>
-              <button class="w-full mt-5 bg-[#ff0000] text-white py-2.5 rounded-xl text-[13px] font-bold">Watch on YouTube →</button>
+            <div class="kmc-app-body p-4">
+              <h3 class="kmc-app-title font-heading text-[17px] font-black text-text leading-tight">${safeText(video.title)}</h3>
+              <p class="kmc-app-desc text-textLight text-[12.5px] leading-[1.65] mt-2 line-clamp-2">${safeText(video.shortDescription)}</p>
+              <div class="kmc-app-meta mt-3 text-[12px] text-textMid font-bold line-clamp-1">🎬 ${safeText(video.relatedProjectName || 'KMC Construction')}</div>
+              <button class="kmc-app-mobile-cta hidden w-full bg-[#ff0000] text-white">Watch Now</button>
+              <button class="kmc-app-actions w-full mt-4 bg-[#ff0000] text-white py-2.5 rounded-xl text-[12px] font-bold">Watch on YouTube →</button>
             </div>
           </article>
         `);
@@ -1914,27 +2089,28 @@
         const image = doc.data();
 
         container.insertAdjacentHTML("beforeend", `
-          <article class="group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg cursor-pointer" onclick="window.open('${safeUrl(image.imageUrl)}', '_blank')">
-            <div class="relative h-[230px] overflow-hidden bg-offWhite">
+          <article class="kmc-app-card group bg-card border border-border rounded-[18px] overflow-hidden transition-all duration-300 shadow-premium hover:border-brand hover:-translate-y-1 hover:shadow-premiumLg cursor-pointer" onclick="window.open('${safeUrl(image.imageUrl)}', '_blank')">
+            <div class="kmc-app-img relative h-[210px] overflow-hidden bg-offWhite">
               <img src="${safeUrl(image.imageUrl)}" alt="${safeText(image.imageTitle || 'Gallery image')}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.07]" />
-              <span class="absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(image.imageType || 'Gallery')}</span>
-              <span class="absolute top-3 right-3 bg-white/90 text-brand text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(image.projectStatus || 'Project')}</span>
+              <span class="kmc-app-badge absolute top-3 left-3 bg-orange text-white text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(image.imageType || 'Gallery')}</span>
+              <span class="kmc-app-status absolute top-3 right-3 bg-white/90 text-brand text-[10px] font-extrabold tracking-[1px] uppercase py-1 px-3 rounded-full">${safeText(image.projectStatus || 'Project')}</span>
             </div>
 
-            <div class="p-5">
-              <h3 class="font-heading text-[18px] font-black text-text leading-tight">${safeText(image.imageTitle)}</h3>
-              <p class="text-brand text-[13px] font-bold mt-2">${safeText(image.projectName)}</p>
+            <div class="kmc-app-body p-4">
+              <h3 class="kmc-app-title font-heading text-[17px] font-black text-text leading-tight">${safeText(image.imageTitle)}</h3>
+              <p class="kmc-app-meta text-brand text-[12px] font-bold mt-2 line-clamp-1">${safeText(image.projectName)}</p>
 
-              <div class="flex items-center gap-1.5 mt-3 text-[13px] text-textMid font-bold">
-                <span>📍</span><span>${safeText(image.location)}</span>
+              <div class="kmc-app-meta flex items-center gap-1.5 mt-2 text-[12px] text-textMid font-bold">
+                <span>📍</span><span class="line-clamp-1">${safeText(image.location)}</span>
               </div>
 
-              <div class="flex gap-2 mt-4 flex-wrap">
-                <span class="bg-brandLight border border-border text-brand text-[11px] font-bold px-3 py-1 rounded-full">${safeText(image.category || 'Project')}</span>
-                <span class="bg-brandLight border border-border text-brand text-[11px] font-bold px-3 py-1 rounded-full">${safeText(image.imageType || 'Image')}</span>
+              <div class="kmc-app-gallery-chip-wrap flex gap-2 mt-3 flex-wrap">
+                <span class="bg-brandLight border border-border text-brand text-[10px] font-bold px-3 py-1 rounded-full">${safeText(image.category || 'Project')}</span>
+                <span class="bg-brandLight border border-border text-brand text-[10px] font-bold px-3 py-1 rounded-full">${safeText(image.imageType || 'Image')}</span>
               </div>
 
-              <button class="w-full mt-5 bg-brand text-white py-2.5 rounded-xl text-[13px] font-bold">View Image</button>
+              <button class="kmc-app-mobile-cta hidden w-full bg-brand text-white">View Image</button>
+              <button class="kmc-app-actions w-full mt-4 bg-brand text-white py-2.5 rounded-xl text-[12px] font-bold">View Image</button>
             </div>
           </article>
         `);
